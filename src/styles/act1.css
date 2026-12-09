@@ -1,0 +1,436 @@
+.act1-screen {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: #050507;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(28px + var(--safe-top)) 26px calc(32px + var(--safe-bottom));
+  text-align: center;
+  overflow: hidden;
+}
+
+.act1-ambient-glow {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 57, 31, 0.14) 0%, rgba(58, 85, 240, 0.08) 45%, transparent 72%);
+  pointer-events: none;
+}
+
+.lock-cake {
+  font-size: 48px;
+  margin-bottom: 14px;
+  animation: gentleFloat 3.4s ease-in-out infinite;
+}
+
+.lock-title {
+  font-family: var(--font-serif);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #ffffff;
+  margin: 0 0 18px;
+  letter-spacing: 0.01em;
+}
+
+.lock-countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(58px, 1fr));
+  gap: 8px;
+  width: 100%;
+  max-width: 296px;
+  margin-bottom: 20px;
+}
+
+.countdown-cell {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 10px 6px;
+}
+
+.countdown-num {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.countdown-lbl {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  margin-top: 2px;
+}
+
+.lock-sub {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.52);
+  margin: 0;
+}
+
+.tap-open-btn {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.tap-pulse-ring {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.tap-pulse-ring::after {
+  content: '';
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  bottom: -12px;
+  left: -12px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  animation: pulseRing 2.4s ease-out infinite;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.86);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.tap-open-text {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.9);
+  animation: softBreath 2.6s ease-in-out infinite;
+}
+
+.tap-loading-box {
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.tap-loading-label {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.tap-progress-track {
+  width: 164px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.tap-progress-fill {
+  width: 18%;
+  height: 100%;
+  border-radius: 999px;
+  background: #f7f09b;
+  transition: width 0.25s ease;
+}
+
+.skip-intro-link {
+  position: absolute;
+  bottom: calc(28px + var(--safe-bottom));
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.78);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.skip-intro-top {
+  position: absolute;
+  top: calc(16px + var(--safe-top));
+  right: 16px;
+  z-index: 8;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.8);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+
+@keyframes softBreath {
+  0%,
+  100% {
+    opacity: 0.65;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.intro-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.garden-canvas {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.intro-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+}
+
+.intro-line-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.intro-serif {
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 8vw, 38px);
+  font-weight: 500;
+  line-height: 1.24;
+  color: #ffffff;
+  margin: 0;
+  max-width: 320px;
+}
+
+.calendar-card {
+  width: 248px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 20px;
+  padding: 14px 14px 16px;
+}
+
+.calendar-header {
+  font-family: var(--font-hand);
+  font-size: 22px;
+  color: #f7f09b;
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+
+.calendar-weekdays,
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+}
+
+.calendar-weekdays span {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  padding-bottom: 4px;
+}
+
+.calendar-day {
+  position: relative;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-hand);
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.calendar-day.is-target {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.calendar-circle-svg {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  bottom: -4px;
+  left: -4px;
+  width: calc(100% + 8px);
+  height: calc(100% + 8px);
+  pointer-events: none;
+}
+
+.calendar-circle-path {
+  fill: none;
+  stroke: #e8391f;
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+}
+
+.pop-headline {
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 8.5vw, 42px);
+  font-weight: 600;
+  line-height: 1.18;
+  color: #ffffff;
+  margin: 0;
+  max-width: 340px;
+  letter-spacing: 0.01em;
+  text-shadow:
+    0 2px 12px rgba(5, 5, 7, 0.96),
+    0 0 26px rgba(5, 5, 7, 0.9);
+}
+
+.pop-word {
+  display: inline-block;
+  white-space: nowrap;
+  margin: 0 4px;
+}
+
+.pop-char {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(18px) scale(0.7);
+}
+
+.pop-subnote {
+  margin-top: 14px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.68);
+  opacity: 0;
+}
+
+.slide-unlock-wrap {
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  bottom: calc(34px + var(--safe-bottom));
+  z-index: 6;
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.slide-track {
+  position: relative;
+  height: 58px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  overflow: hidden;
+}
+
+.slide-label {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 36px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: rgba(255, 255, 255, 0.84);
+  pointer-events: none;
+}
+
+.slide-thumb {
+  position: relative;
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #11131a;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.slide-thumb:active {
+  cursor: grabbing;
+}
+
+.radial-wipe-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 50;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 82%, #c9d9f8 0%, #b4bfe8 42%, #8fb1e3 100%);
+  clip-path: circle(0% at 50% 86%);
+  -webkit-clip-path: circle(0% at 50% 86%);
+}
+
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}

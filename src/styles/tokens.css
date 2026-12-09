@@ -1,0 +1,208 @@
+:root {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-hand: 'Caveat', cursive;
+  --font-pixel: 'Silkscreen', monospace;
+
+  --act1-bg: #050507;
+  --act1-rose: #e8391f;
+  --act1-vine: #3a55f0;
+
+  --act2-ink: #1e2438;
+  --act2-ink-soft: rgba(30, 36, 56, 0.68);
+  --act2-blue-ink: #275894;
+  --pill-yellow: #f7f09b;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  height: -webkit-fill-available;
+  overflow: hidden;
+  background: #090b12;
+  font-family: var(--font-sans);
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+#phone-stage {
+  width: 100%;
+  height: 100vh;
+  height: -webkit-fill-available;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 20%, #1a2138 0%, #090b12 72%);
+}
+
+#app-shell {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  min-width: 320px;
+  height: 100vh;
+  height: -webkit-fill-available;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--act1-bg);
+}
+
+@media (min-width: 500px) {
+  #phone-stage {
+    padding: 20px;
+  }
+
+  #app-shell {
+    width: 390px;
+    height: 844px;
+    max-height: calc(100vh - 40px);
+    max-height: calc(100dvh - 40px);
+    border-radius: 46px;
+    border: 8px solid #1b1e29;
+    box-shadow:
+      0 32px 90px rgba(0, 0, 0, 0.72),
+      0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+  }
+}
+
+#screen-root,
+#sheet-root,
+#fx-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+#screen-root {
+  z-index: 2;
+}
+
+#sheet-root {
+  z-index: 20;
+  pointer-events: none;
+}
+
+#fx-overlay {
+  z-index: 40;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+#film-grain {
+  position: absolute;
+  top: -40%;
+  right: -40%;
+  bottom: -40%;
+  left: -40%;
+  z-index: 15;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.75) 0.7px, transparent 0.7px);
+  background-size: 4px 4px;
+  animation: grainShift 0.9s steps(3) infinite;
+  transition: opacity 0.6s ease;
+}
+
+.act2-active #film-grain {
+  opacity: 0.015;
+}
+
+.lite-mode #film-grain {
+  animation: none;
+  opacity: 0.02;
+}
+
+@keyframes grainShift {
+  0% {
+    transform: translate(0, 0);
+  }
+  33% {
+    transform: translate(-1.5%, 1%);
+  }
+  66% {
+    transform: translate(1%, -1.5%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.sticker-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.sticker-emoji-fallback {
+  line-height: 1;
+  display: inline-block;
+}
+
+.celebration-burst-layer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 30;
+}
+
+.burst-confetti {
+  position: absolute;
+  display: block;
+}
+
+.floating-balloon {
+  position: absolute;
+  bottom: 0;
+  width: 34px;
+  height: 76px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.balloon-body {
+  width: 32px;
+  height: 39px;
+  border-radius: 50% 50% 48% 48% / 44% 44% 56% 56%;
+  background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.75), var(--balloon-color) 48%);
+}
+
+.balloon-string {
+  width: 1px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #film-grain {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.15s !important;
+  }
+}

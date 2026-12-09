@@ -1,7 +1,7 @@
 export const INTRO_STEPS = [
   {
     id: 'step-1',
-    text: 'Hey Birthday Boy…',
+    text: 'Hey Fahad…',
     sub: 'A small corner of the internet made just for today.',
     emoji: '✨',
   },
@@ -23,31 +23,14 @@ export const INTRO_STEPS = [
 ];
 
 export const FRIEND_CHAT_MESSAGES = [
-  {
-    id: 'm1',
-    sender: 'friend',
-    text: 'Happy Birthday, bro! 🎉 Today is all about you — December 9.',
-  },
-  {
-    id: 'm2',
-    sender: 'friend',
-    text: 'Put together your favorite photos and clips in one place so you can look back at how far you’ve come.',
-  },
-  {
-    id: 'm3',
-    sender: 'friend',
-    text: 'Whether it’s representing at festivals, dressing up sharp, or just bringing good energy everywhere you go — you always stand out.',
-  },
-  {
-    id: 'm4',
-    sender: 'friend',
-    text: 'Wishing you a year full of wins, peace of mind, good health, and memories even bigger than the last.',
-  },
-  {
-    id: 'm5',
-    sender: 'friend',
-    text: 'Enjoy today to the fullest. Proud to call you my friend! 🙌',
-  },
+  { id: 'm1', sender: 'friend', text: "Assalamualaikum Fahad 🤍 Happy Birthday, bro! 🎂🎉" },
+  { id: 'm2', sender: 'friend', text: "Today I want to say something from my heart. You are truly my one and best friend 🫂✨" },
+  { id: 'm3', sender: 'friend', text: "Everywhere, every time I needed help, you stood by me — and you never once said no, only “yes, I’m here.”" },
+  { id: 'm4', sender: 'friend', text: "Friends like you are rare, and I’m so grateful to Allah for you 🤲" },
+  { id: 'm5', sender: 'friend', text: "May Allah give you so much happiness, success and barakah in your life 🌟" },
+  { id: 'm6', sender: 'friend', text: "May He keep your parents and my bhabhi always healthy, safe and smiling 🤍" },
+  { id: 'm7', sender: 'friend', text: "And may He bless you with the best life partner, someone who understands you and makes your life beautiful 💍💫" },
+  { id: 'm8', sender: 'friend', text: "I made this small gift just for you today 🎁 Always yours — Bilal 🤝❤️" },
 ];
 
 export const ENCOURAGEMENT_STRIP = [
@@ -148,10 +131,10 @@ export const BIRTHDAY_COUPONS = [
 ];
 
 export const CLOSING_NOTE = {
-  heading: 'Happy Birthday, My Friend',
+  heading: 'Happy Birthday, Fahad 🤍',
   paragraphs: [
     'Today is December 9 — your day to pause, celebrate yourself, and enjoy every bit of love coming your way.',
     'Thank you for being someone who brings warmth, loyalty, and great energy to everyone around you. Here’s to another year of leveling up, staying rooted, and making even better memories.',
   ],
-  signOff: 'Always cheering for you — Your Friend',
+  signOff: 'Always yours — Bilal 🤝❤️',
 };

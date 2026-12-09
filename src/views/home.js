@@ -92,7 +92,7 @@ export function mountHome(root) {
           Friend Note 💬
         </div>
         <div class="tile-mini-bubble" style="background:rgba(255,255,255,0.82); border-radius:14px 14px 14px 4px; padding:9px 11px; font-size:12px; line-height:1.35; color:#1e2438;">
-          “Happy Birthday, bro! Today is all about you…”
+          “Assalamualaikum Fahad 🤍 Happy Birthday, bro!…”
         </div>
         <div class="tile-date-foot" style="margin-top:8px; font-size:11px; font-weight:600; color:rgba(30,36,56,0.58);">
           Tap to read · Dec 9

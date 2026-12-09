@@ -1,7 +1,7 @@
 export const MEDIA_ITEMS = [
   {
     id: 'mem-13',
-    src: '/media/memory-13.jpg',
+    src: './media/memory-13.jpg',
     type: 'image',
     category: 'tradition',
     featured: true,
@@ -10,7 +10,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-14',
-    src: '/media/memory-14.jpg',
+    src: './media/memory-14.jpg',
     type: 'image',
     category: 'festival',
     featured: true,
@@ -19,8 +19,8 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'vid-01',
-    src: '/media/clip-01.mp4',
-    poster: '/media/memory-01.jpg',
+    src: './media/clip-01.mp4',
+    poster: './media/memory-01.jpg',
     type: 'video',
     category: 'videos',
     featured: true,
@@ -29,7 +29,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-01',
-    src: '/media/memory-01.jpg',
+    src: './media/memory-01.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Main character energy',
@@ -37,7 +37,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-02',
-    src: '/media/memory-02.jpg',
+    src: './media/memory-02.jpg',
     type: 'image',
     category: 'moments',
     caption: 'One for the Dec 9 archive',
@@ -45,7 +45,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-15',
-    src: '/media/memory-15.jpg',
+    src: './media/memory-15.jpg',
     type: 'image',
     category: 'festival',
     caption: 'Youth Peace Festival · Moments on stage & off',
@@ -53,8 +53,8 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'vid-02',
-    src: '/media/clip-02.mp4',
-    poster: '/media/memory-06.jpg',
+    src: './media/clip-02.mp4',
+    poster: './media/memory-06.jpg',
     type: 'video',
     category: 'videos',
     featured: true,
@@ -63,7 +63,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-03',
-    src: '/media/memory-03.jpg',
+    src: './media/memory-03.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Good light, better company',
@@ -71,7 +71,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-04',
-    src: '/media/memory-04.jpg',
+    src: './media/memory-04.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Always showing up sharp',
@@ -79,7 +79,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-05',
-    src: '/media/memory-05.jpg',
+    src: './media/memory-05.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Keep this vibe all year',
@@ -87,7 +87,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-16',
-    src: '/media/memory-16.jpg',
+    src: './media/memory-16.jpg',
     type: 'image',
     category: 'festival',
     caption: '16th National Youth Peace Festival · Memories',
@@ -95,7 +95,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-06',
-    src: '/media/memory-06.jpg',
+    src: './media/memory-06.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Feed-worthy frame',
@@ -103,7 +103,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-07',
-    src: '/media/memory-07.jpg',
+    src: './media/memory-07.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Another favorite shot',
@@ -111,7 +111,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-08',
-    src: '/media/memory-08.jpg',
+    src: './media/memory-08.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Caught in the moment',
@@ -119,7 +119,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-09',
-    src: '/media/memory-09.jpg',
+    src: './media/memory-09.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Classic look',
@@ -127,7 +127,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-10',
-    src: '/media/memory-10.jpg',
+    src: './media/memory-10.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Stepping out right',
@@ -135,7 +135,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-11',
-    src: '/media/memory-11.jpg',
+    src: './media/memory-11.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Memories worth keeping',
@@ -143,7 +143,7 @@ export const MEDIA_ITEMS = [
   },
   {
     id: 'mem-12',
-    src: '/media/memory-12.jpg',
+    src: './media/memory-12.jpg',
     type: 'image',
     category: 'moments',
     caption: 'Here’s to another big chapter',
